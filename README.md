@@ -13,8 +13,8 @@ SONAR_TOKEN=            # User token for SonarQube authentication
 
 # Maven proxy configuration
 MAVEN_PROXY_URL=        # URL of the Maven proxy server
-MAVEN_PROXY_USERNAME=   # Username for the Maven proxy (leave blank if not used)
-MAVEN_PROXY_TOKEN=      # Token for the Maven proxy (leave blank if not used)
+# MAVEN_PROXY_USERNAME/MAVEN_PROXY_TOKEN are no longer referenced by the shared workflow or ci-settings.xml:
+# mirror nexus-proxy auth uses NEXUS_USERNAME/NEXUS_PASSWORD, reads from repo-api.ebruno.fr (Reposilite) are anonymous.
 
 # GitHub configuration
 GITHUBORG=              # Name of the GitHub organization or Account
